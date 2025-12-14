@@ -1,0 +1,26 @@
+{
+    "key": "group_5e9d5407822de",
+    "title": "নিউজের সোল্ডার\/সাবহেডিং ও রিপোর্টারের নাম",
+    "fields": [],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "acf_after_title",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "modified": 1761845556,
+    "local_file": "C:xampphtdocslearning-wordpress\/wp-content\/themes\/1-no-theme-new-york\/acf-json\/group_5e9d5407822de.json"
+}

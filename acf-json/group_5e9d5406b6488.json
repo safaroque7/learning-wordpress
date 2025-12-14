@@ -1,0 +1,26 @@
+{
+    "key": "group_5e9d5406b6488",
+    "title": "কবে শেষ হবে তার তারিখ লিখুন",
+    "fields": [],
+    "location": [
+        [
+            {
+                "param": "post_type",
+                "operator": "==",
+                "value": "post"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "seamless",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "display_title": "",
+    "modified": 1761845556,
+    "local_file": "C:xampphtdocslearning-wordpress\/wp-content\/themes\/1-no-theme-new-york\/acf-json\/group_5e9d5406b6488.json"
+}

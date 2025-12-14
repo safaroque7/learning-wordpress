@@ -1,0 +1,15 @@
+<?php
+get_header();
+get_template_part('parts/sections/section-2');
+get_template_part('parts/advertisement/ad-3-5');
+get_template_part('parts/sections/section-3');
+get_template_part('parts/advertisement/ad-6-8');
+get_template_part('parts/sections/section-4');
+get_template_part('parts/advertisement/ad-9-10');
+get_template_part('parts/sections/section-5');
+get_template_part('parts/sections/section-6');
+get_template_part('parts/sections/section-7');
+get_template_part('parts/sections/section-8');
+get_template_part('parts/sections/section-9');
+get_template_part('parts/sections/section-10');
+get_footer();
